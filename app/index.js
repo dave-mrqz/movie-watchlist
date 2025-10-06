@@ -4,16 +4,7 @@ export default function Home() {
   return (
     <ScrollView contentContainerStyle={styles.scrollContent}>
       <View style={styles.container}>
-        <Image
-          // Replace with a local asset if you prefer:
-          // source={require('../assets/oscar.png')}
-          source={{
-            uri: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Academy_Award_trophy.png/480px-Academy_Award_trophy.png'
-          }}
-          style={styles.image}
-          accessible
-          accessibilityLabel="Oscar statuette"
-        />
+        <Image source={require('../assets/images/oscar.png')} style={styles.image} />
         <Text style={styles.title}>Oscars Watchlist</Text>
         <Text style={styles.subtitle}>
           Browse nominees on the Films tab and add them to your Watchlist.
@@ -26,28 +17,26 @@ export default function Home() {
 const styles = StyleSheet.create({
   scrollContent: {
     flexGrow: 1,
-  },
-  container: {
-    flex: 1,
-    alignItems: 'center',
     justifyContent: 'center',
     padding: 24,
   },
+  container: {
+    alignItems: 'center',
+  },
   image: {
-    width: 180,
-    height: 220,
+    width: 120,
+    height: 120,
     resizeMode: 'contain',
-    marginBottom: 16,
   },
   title: {
-    fontSize: 24,
+    fontSize: 28,
     fontWeight: '700',
-    textAlign: 'center',
-    marginBottom: 8,
+    marginTop: 12,
   },
   subtitle: {
     fontSize: 16,
-    color: '#555',
+    color: '#666',
     textAlign: 'center',
+    marginTop: 8,
   },
 });
