@@ -1,0 +1,476 @@
+[
+  {
+    "id": "2024-oppenheimer",
+    "title": "Oppenheimer",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": true,
+    "comments": []
+  },
+  {
+    "id": "2024-poor-things",
+    "title": "Poor Things",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-killers-of-the-flower-moon",
+    "title": "Killers of the Flower Moon",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-the-holdovers",
+    "title": "The Holdovers",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-american-fiction",
+    "title": "American Fiction",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-barbie",
+    "title": "Barbie",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-maestro",
+    "title": "Maestro",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-past-lives",
+    "title": "Past Lives",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-anatomy-of-a-fall",
+    "title": "Anatomy of a Fall",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2024-the-zone-of-interest",
+    "title": "The Zone of Interest",
+    "category": "Best Picture",
+    "oscarsCeremony": 96,
+    "oscarsYear": 2024,
+    "releaseYear": 2023,
+    "won": false,
+    "comments": []
+  },
+
+  {
+    "id": "2023-everything-everywhere-all-at-once",
+    "title": "Everything Everywhere All at Once",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": true,
+    "comments": []
+  },
+  {
+    "id": "2023-all-quiet-on-the-western-front",
+    "title": "All Quiet on the Western Front",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-avatar-the-way-of-water",
+    "title": "Avatar: The Way of Water",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-the-banshees-of-inisherin",
+    "title": "The Banshees of Inisherin",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-elvis",
+    "title": "Elvis",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-the-fabelmans",
+    "title": "The Fabelmans",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-tar",
+    "title": "TÁR",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-top-gun-maverick",
+    "title": "Top Gun: Maverick",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-triangle-of-sadness",
+    "title": "Triangle of Sadness",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2023-women-talking",
+    "title": "Women Talking",
+    "category": "Best Picture",
+    "oscarsCeremony": 95,
+    "oscarsYear": 2023,
+    "releaseYear": 2022,
+    "won": false,
+    "comments": []
+  },
+
+  {
+    "id": "2022-coda",
+    "title": "CODA",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": true,
+    "comments": []
+  },
+  {
+    "id": "2022-belfast",
+    "title": "Belfast",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-dont-look-up",
+    "title": "Don't Look Up",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-drive-my-car",
+    "title": "Drive My Car",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-dune",
+    "title": "Dune",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-king-richard",
+    "title": "King Richard",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-licorice-pizza",
+    "title": "Licorice Pizza",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-nightmare-alley",
+    "title": "Nightmare Alley",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-the-power-of-the-dog",
+    "title": "The Power of the Dog",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2022-west-side-story",
+    "title": "West Side Story",
+    "category": "Best Picture",
+    "oscarsCeremony": 94,
+    "oscarsYear": 2022,
+    "releaseYear": 2021,
+    "won": false,
+    "comments": []
+  },
+
+  {
+    "id": "2021-nomadland",
+    "title": "Nomadland",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": true,
+    "comments": []
+  },
+  {
+    "id": "2021-the-father",
+    "title": "The Father",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2021-judas-and-the-black-messiah",
+    "title": "Judas and the Black Messiah",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2021-mank",
+    "title": "Mank",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2021-minari",
+    "title": "Minari",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2021-promising-young-woman",
+    "title": "Promising Young Woman",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2021-sound-of-metal",
+    "title": "Sound of Metal",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2021-the-trial-of-the-chicago-7",
+    "title": "The Trial of the Chicago 7",
+    "category": "Best Picture",
+    "oscarsCeremony": 93,
+    "oscarsYear": 2021,
+    "releaseYear": 2020,
+    "won": false,
+    "comments": []
+  },
+
+  {
+    "id": "2020-parasite",
+    "title": "Parasite",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": true,
+    "comments": []
+  },
+  {
+    "id": "2020-ford-v-ferrari",
+    "title": "Ford v Ferrari",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-the-irishman",
+    "title": "The Irishman",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-jojo-rabbit",
+    "title": "Jojo Rabbit",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-joker",
+    "title": "Joker",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-little-women",
+    "title": "Little Women",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-marriage-story",
+    "title": "Marriage Story",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-1917",
+    "title": "1917",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  },
+  {
+    "id": "2020-once-upon-a-time-in-hollywood",
+    "title": "Once Upon a Time in Hollywood",
+    "category": "Best Picture",
+    "oscarsCeremony": 92,
+    "oscarsYear": 2020,
+    "releaseYear": 2019,
+    "won": false,
+    "comments": []
+  }
+]
